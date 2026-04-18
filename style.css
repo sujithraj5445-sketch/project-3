@@ -1,0 +1,160 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background: linear-gradient(to right, #e7d5d500, #943535);
+    color: #040303;
+    font-family: "Trirong", serif;
+}
+    
+
+/* Header */
+header {
+    text-align:center;
+    padding: 20px;
+    background: #0b59c7;
+    color: rgb(255, 255, 255);
+    font-family: "Audiowide", sans-serif;
+    
+}
+
+nav ul {
+    display: flex;
+    justify-content:flex-end;
+    list-style: none;
+    margin-top: 10px;
+    flex-direction: row;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: rgb(247, 247, 247);
+    text-decoration: solid;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+    color: rgb(153, 5, 23);
+}
+
+/* Sections */
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+/* About Image */
+#about img {
+    width: 200px;
+    border-radius: 50%;
+       
+}
+
+/* Projects */
+.project-card {
+    display: inline-block;
+    width: 250px;
+    margin: 20px;
+    padding: 15px;
+    background: rgb(189, 171, 171);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;   
+}
+
+/* Animation */
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.project-card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #0b59c7;
+    padding: 8px 12px;
+    border-radius: 5px;
+        transition: 0.3s;
+}
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.project-card a:hover {
+    background: #150505;
+}
+/* Form */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    background: #0d47a1;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    border-radius: 50px;
+}
+
+/* Button hover */
+button:hover {
+    background: #0f1113;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #0d47a1;
+    color: white;
+}
+    
+section .sci a{
+    border: 2px solid rgb(8, 171, 8);
+    display: inline-flex;
+    padding: 10px;
+    font-size: 30px;
+    color: rgb(14, 19, 55);
+    margin:  8px;
+    border-radius: 20%;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgb(67, 8, 8)
+}
+
+section .sci a:hover {
+    background: #329248;
+    color: white;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
